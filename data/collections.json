@@ -1,0 +1,37 @@
+[
+  {
+    "id": "womens-outerwear",
+    "slug": "womens-outerwear",
+    "name": "Womenswear Outerwear",
+    "description": "Tailored silhouettes and premium wool coats designed for transitions.",
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1200"
+  },
+  {
+    "id": "womens-knitwear",
+    "slug": "womens-knitwear",
+    "name": "Womenswear Knitwear",
+    "description": "Luxurious cashmere and merino wool knits for effortless layering.",
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=1200"
+  },
+  {
+    "id": "menswear",
+    "slug": "menswear",
+    "name": "Menswear",
+    "description": "Refined modern wardrobe essentials with clean tailoring.",
+    "image": "https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?q=80&w=1200"
+  },
+  {
+    "id": "accessories",
+    "slug": "accessories",
+    "name": "Accessories",
+    "description": "Sculptural leather goods and minimalist jewelry pieces.",
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=1200"
+  },
+  {
+    "id": "atelier-edit",
+    "slug": "atelier-edit",
+    "name": "The Atelier Edit",
+    "description": "Limited-edition archival designs and couture-level craftsmanship.",
+    "image": "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=1600"
+  }
+]

@@ -1,0 +1,524 @@
+[
+  {
+    "id": "p001",
+    "slug": "the-wool-overcoat-stone",
+    "name": "The Wool Overcoat",
+    "collection": "womens-outerwear",
+    "price": 480,
+    "currency": "USD",
+    "colors": [
+      { "name": "Stone", "hex": "#C9BFAF" },
+      { "name": "Ink", "hex": "#181614" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "outOfStockSizes": ["XS"],
+    "description": "A considered silhouette cut from double-faced Italian wool. Features drop shoulders, a clean button closure, and generous side welt pockets. Perfect for layered winter dressing.",
+    "fabric": "100% Virgin Wool, Italian milled. Dry clean only.",
+    "images": [
+      "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1200",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?q=80&w=1200"
+    ],
+    "isNew": true,
+    "isSale": false
+  },
+  {
+    "id": "p002",
+    "slug": "the-tailored-trench-sand",
+    "name": "The Tailored Trench",
+    "collection": "womens-outerwear",
+    "price": 520,
+    "currency": "USD",
+    "colors": [
+      { "name": "Sand", "hex": "#D2C5B3" },
+      { "name": "Olive", "hex": "#6B6B4D" }
+    ],
+    "sizes": ["S", "M", "L"],
+    "outOfStockSizes": ["L"],
+    "description": "A rain-resistant, double-breasted trench coat with structured epaulets, a belt to define the waist, and full lining. Designed to transition effortlessly across seasons.",
+    "fabric": "80% Organic Cotton, 20% Nylon. Water-repellent finish.",
+    "images": [
+      "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?q=80&w=1200",
+      "https://images.unsplash.com/photo-1495385794356-15371f348c31?q=80&w=1200"
+    ],
+    "isNew": false,
+    "isSale": false
+  },
+  {
+    "id": "p003",
+    "slug": "double-faced-wool-jacket",
+    "name": "Double-Faced Wool Jacket",
+    "collection": "womens-outerwear",
+    "price": 410,
+    "currency": "USD",
+    "colors": [
+      { "name": "Ink", "hex": "#181614" },
+      { "name": "Cream", "hex": "#F7F4EF" }
+    ],
+    "sizes": ["XS", "S", "M", "L"],
+    "outOfStockSizes": [],
+    "description": "An oversized jacket tailored with clean lines, raw edges, and deep patch pockets. Fabricated from mid-weight wool blend for a soft, unlined drape.",
+    "fabric": "80% Wool, 20% Polyamide. Dry clean recommended.",
+    "images": [
+      "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?q=80&w=1200",
+      "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1200"
+    ],
+    "isNew": true,
+    "isSale": false
+  },
+  {
+    "id": "p004",
+    "slug": "minimalist-shearling-coat",
+    "name": "Minimalist Shearling Coat",
+    "collection": "womens-outerwear",
+    "price": 850,
+    "currency": "USD",
+    "colors": [
+      { "name": "Cream", "hex": "#F7F4EF" },
+      { "name": "Charcoal", "hex": "#3A3733" }
+    ],
+    "sizes": ["S", "M", "L"],
+    "outOfStockSizes": ["S"],
+    "description": "Reversible longline coat in plush, light cream shearling with smooth leather detailing on the reverse. Warmth meets minimalist clean tailoring.",
+    "fabric": "100% Merino Shearling. Professional leather clean only.",
+    "images": [
+      "https://images.unsplash.com/photo-1495385794356-15371f348c31?q=80&w=1200",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?q=80&w=1200"
+    ],
+    "isNew": false,
+    "isSale": false
+  },
+  {
+    "id": "p005",
+    "slug": "classic-wrap-coat",
+    "name": "Classic Wrap Coat",
+    "collection": "womens-outerwear",
+    "price": 490,
+    "currency": "USD",
+    "colors": [
+      { "name": "Camel", "hex": "#C59A6F" },
+      { "name": "Ink", "hex": "#181614" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "outOfStockSizes": ["XL"],
+    "description": "A drape-collar wrap coat with clean tailoring and a self-tie belt. Cut from signature wool-cashmere blend for a smooth, premium handfeel.",
+    "fabric": "90% Wool, 10% Cashmere. Dry clean.",
+    "images": [
+      "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1200",
+      "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?q=80&w=1200"
+    ],
+    "isNew": false,
+    "isSale": true
+  },
+  {
+    "id": "p006",
+    "slug": "cropped-structured-jacket",
+    "name": "Cropped Structured Jacket",
+    "collection": "womens-outerwear",
+    "price": 360,
+    "currency": "USD",
+    "colors": [
+      { "name": "Ink", "hex": "#181614" }
+    ],
+    "sizes": ["S", "M", "L"],
+    "outOfStockSizes": [],
+    "description": "A boxy, modern cropped jacket with sharp collars, concealed snap buttons, and structured lining. Ideal for a contemporary tailored silhouette.",
+    "fabric": "100% Wool Crepe. Made in Portugal.",
+    "images": [
+      "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?q=80&w=1200",
+      "https://images.unsplash.com/photo-1495385794356-15371f348c31?q=80&w=1200"
+    ],
+    "isNew": true,
+    "isSale": false
+  },
+  {
+    "id": "p007",
+    "slug": "oversized-cashmere-crew",
+    "name": "Oversized Cashmere Crew",
+    "collection": "womens-knitwear",
+    "price": 320,
+    "currency": "USD",
+    "colors": [
+      { "name": "Oatmeal", "hex": "#E3DCCF" },
+      { "name": "Stone", "hex": "#C9BFAF" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "outOfStockSizes": ["XS", "XL"],
+    "description": "An essential crewneck sweater with a loose, boxy silhouette and dropped shoulders. Knit from grade-A Mongolian cashmere for unmatched softness.",
+    "fabric": "100% Cashmere. Hand wash cold or dry clean.",
+    "images": [
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=1200",
+      "https://images.unsplash.com/photo-1583744946564-b52ac1c389c8?q=80&w=1200"
+    ],
+    "isNew": true,
+    "isSale": false
+  },
+  {
+    "id": "p008",
+    "slug": "ribbed-merino-turtleneck",
+    "name": "Ribbed Merino Turtleneck",
+    "collection": "womens-knitwear",
+    "price": 240,
+    "currency": "USD",
+    "colors": [
+      { "name": "Ink", "hex": "#181614" },
+      { "name": "Clay", "hex": "#B8896B" }
+    ],
+    "sizes": ["XS", "S", "M", "L"],
+    "outOfStockSizes": [],
+    "description": "Form-fitting turtleneck in fine ribbed merino wool. A classic laying piece featuring extended cuffs and clean flatlock seams.",
+    "fabric": "100% Extra-fine Merino Wool.",
+    "images": [
+      "https://images.unsplash.com/photo-1583744946564-b52ac1c389c8?q=80&w=1200",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=1200"
+    ],
+    "isNew": false,
+    "isSale": false
+  },
+  {
+    "id": "p009",
+    "slug": "alpaca-blend-cardigan",
+    "name": "Alpaca Blend Cardigan",
+    "collection": "womens-knitwear",
+    "price": 290,
+    "currency": "USD",
+    "colors": [
+      { "name": "Sand", "hex": "#D2C5B3" },
+      { "name": "Stone", "hex": "#C9BFAF" }
+    ],
+    "sizes": ["XS", "S", "M", "L"],
+    "outOfStockSizes": ["XS"],
+    "description": "A soft, fuzzy cardigan knit from an alpaca-wool blend. Features custom horn buttons, a deep V-neck, and relaxed cuffs.",
+    "fabric": "50% Alpaca, 30% Wool, 20% Recycled Nylon.",
+    "images": [
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=1200",
+      "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1200"
+    ],
+    "isNew": false,
+    "isSale": true
+  },
+  {
+    "id": "p010",
+    "slug": "chunky-wool-sweater",
+    "name": "Chunky Wool Sweater",
+    "collection": "womens-knitwear",
+    "price": 270,
+    "currency": "USD",
+    "colors": [
+      { "name": "Off-White", "hex": "#FAF9F6" },
+      { "name": "Charcoal", "hex": "#3A3733" }
+    ],
+    "sizes": ["S", "M", "L"],
+    "outOfStockSizes": [],
+    "description": "Thick-knit sweater crafted from chunky wool yarn. Features a mock neck and ribbed trims, designed for a cozy, structured silhouette.",
+    "fabric": "100% Organic Wool. Dry clean.",
+    "images": [
+      "https://images.unsplash.com/photo-1583744946564-b52ac1c389c8?q=80&w=1200",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=1200"
+    ],
+    "isNew": true,
+    "isSale": false
+  },
+  {
+    "id": "p011",
+    "slug": "mock-neck-merino-top",
+    "name": "Mock Neck Merino Top",
+    "collection": "womens-knitwear",
+    "price": 180,
+    "currency": "USD",
+    "colors": [
+      { "name": "Ink", "hex": "#181614" },
+      { "name": "Oatmeal", "hex": "#E3DCCF" }
+    ],
+    "sizes": ["XS", "S", "M", "L"],
+    "outOfStockSizes": [],
+    "description": "Lightweight mock neck knit top crafted from superfine merino wool. Extremely breathable, perfect for layering under outerwear.",
+    "fabric": "100% Superfine Merino Wool.",
+    "images": [
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=1200",
+      "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?q=80&w=1200"
+    ],
+    "isNew": false,
+    "isSale": false
+  },
+  {
+    "id": "p012",
+    "slug": "fine-knit-polo-sweater",
+    "name": "Fine-Knit Polo Sweater",
+    "collection": "womens-knitwear",
+    "price": 220,
+    "currency": "USD",
+    "colors": [
+      { "name": "Olive", "hex": "#6B6B4D" },
+      { "name": "Clay", "hex": "#B8896B" }
+    ],
+    "sizes": ["S", "M", "L"],
+    "outOfStockSizes": [],
+    "description": "An elegant knit top featuring a structured polo collar, open placket, and ribbed detailing at the cuffs and hem.",
+    "fabric": "70% Cotton, 30% Silk. Hand wash cold.",
+    "images": [
+      "https://images.unsplash.com/photo-1583744946564-b52ac1c389c8?q=80&w=1200",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=1200"
+    ],
+    "isNew": false,
+    "isSale": false
+  },
+  {
+    "id": "p013",
+    "slug": "structured-blazer-ink",
+    "name": "Structured Blazer",
+    "collection": "menswear",
+    "price": 450,
+    "currency": "USD",
+    "colors": [
+      { "name": "Ink", "hex": "#181614" },
+      { "name": "Charcoal", "hex": "#3A3733" }
+    ],
+    "sizes": ["46", "48", "50", "52", "54"],
+    "outOfStockSizes": ["46"],
+    "description": "Single-breasted wool blazer with clean lines, narrow notch lapels, and subtle pick-stitch details. Built with half-canvas construction for durability.",
+    "fabric": "100% Virgin Wool, lining: 100% Viscose. Milled in Italy.",
+    "images": [
+      "https://images.unsplash.com/photo-1505022610485-0249ba5b3675?q=80&w=1200",
+      "https://images.unsplash.com/photo-1516257984-b1b4d707412e?q=80&w=1200"
+    ],
+    "isNew": true,
+    "isSale": false
+  },
+  {
+    "id": "p014",
+    "slug": "classic-cotton-trench",
+    "name": "Classic Cotton Trench",
+    "collection": "menswear",
+    "price": 490,
+    "currency": "USD",
+    "colors": [
+      { "name": "Sand", "hex": "#D2C5B3" }
+    ],
+    "sizes": ["48", "50", "52", "54"],
+    "outOfStockSizes": ["54"],
+    "description": "A smart double-breasted cotton-gabardine trench coat. Includes storm flaps, throat latch, and a coordinating buckled belt.",
+    "fabric": "100% Cotton Gabardine.",
+    "images": [
+      "https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?q=80&w=1200",
+      "https://images.unsplash.com/photo-1488161628813-04466f872be2?q=80&w=1200"
+    ],
+    "isNew": false,
+    "isSale": false
+  },
+  {
+    "id": "p015",
+    "slug": "cashmere-crewneck-sweater",
+    "name": "Cashmere Crewneck Sweater",
+    "collection": "menswear",
+    "price": 340,
+    "currency": "USD",
+    "colors": [
+      { "name": "Charcoal", "hex": "#3A3733" },
+      { "name": "Oatmeal", "hex": "#E3DCCF" }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "outOfStockSizes": [],
+    "description": "Classic crewneck sweater knit from luxurious 2-ply cashmere. A midweight wardrobe staple with a refined standard fit.",
+    "fabric": "100% Cashmere.",
+    "images": [
+      "https://images.unsplash.com/photo-1516257984-b1b4d707412e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1505022610485-0249ba5b3675?q=80&w=1200"
+    ],
+    "isNew": false,
+    "isSale": false
+  },
+  {
+    "id": "p016",
+    "slug": "relaxed-tailored-trouser",
+    "name": "Relaxed Tailored Trouser",
+    "collection": "menswear",
+    "price": 260,
+    "currency": "USD",
+    "colors": [
+      { "name": "Charcoal", "hex": "#3A3733" },
+      { "name": "Ink", "hex": "#181614" }
+    ],
+    "sizes": ["46", "48", "50", "52"],
+    "outOfStockSizes": [],
+    "description": "Double-pleated front trouser with a relaxed straight leg. Designed with adjustable waist tabs, slip pockets, and blind hems.",
+    "fabric": "100% Merino Wool, woven in France.",
+    "images": [
+      "https://images.unsplash.com/photo-1488161628813-04466f872be2?q=80&w=1200",
+      "https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?q=80&w=1200"
+    ],
+    "isNew": true,
+    "isSale": false
+  },
+  {
+    "id": "p017",
+    "slug": "wool-bomber-jacket",
+    "name": "Wool Bomber Jacket",
+    "collection": "menswear",
+    "price": 390,
+    "currency": "USD",
+    "colors": [
+      { "name": "Ink", "hex": "#181614" }
+    ],
+    "sizes": ["M", "L", "XL"],
+    "outOfStockSizes": [],
+    "description": "A refined interpretation of the military bomber jacket. Features high-quality wool fabric, a two-way zip closure, and minimal ribbed trim.",
+    "fabric": "85% Wool, 15% Cashmere.",
+    "images": [
+      "https://images.unsplash.com/photo-1505022610485-0249ba5b3675?q=80&w=1200",
+      "https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?q=80&w=1200"
+    ],
+    "isNew": false,
+    "isSale": true
+  },
+  {
+    "id": "p018",
+    "slug": "poplin-button-down",
+    "name": "Poplin Button-Down",
+    "collection": "menswear",
+    "price": 160,
+    "currency": "USD",
+    "colors": [
+      { "name": "White", "hex": "#FFFFFF" },
+      { "name": "Light Blue", "hex": "#DCE9F5" }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "outOfStockSizes": ["S"],
+    "description": "Crisp organic cotton-poplin shirt designed with a pointed collar, single curved chest pocket, and rounded adjustable cuffs.",
+    "fabric": "100% Organic Cotton. Made in Italy.",
+    "images": [
+      "https://images.unsplash.com/photo-1488161628813-04466f872be2?q=80&w=1200",
+      "https://images.unsplash.com/photo-1516257984-b1b4d707412e?q=80&w=1200"
+    ],
+    "isNew": false,
+    "isSale": false
+  },
+  {
+    "id": "p019",
+    "slug": "sculptural-leather-tote",
+    "name": "Sculptural Leather Tote",
+    "collection": "accessories",
+    "price": 680,
+    "currency": "USD",
+    "colors": [
+      { "name": "Ink", "hex": "#181614" },
+      { "name": "Cognac", "hex": "#784A31" }
+    ],
+    "sizes": ["One Size"],
+    "outOfStockSizes": [],
+    "description": "A spacious, open-top tote crafted from premium full-grain Italian leather. Features structural curves, internal zip pocket, and gold-stamped logo.",
+    "fabric": "100% Calfskin Leather. Made in Florence.",
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=1200",
+      "https://images.unsplash.com/photo-1559563458-527698bf5295?q=80&w=1200"
+    ],
+    "isNew": true,
+    "isSale": false
+  },
+  {
+    "id": "p020",
+    "slug": "minimalist-shoulder-bag",
+    "name": "Minimalist Shoulder Bag",
+    "collection": "accessories",
+    "price": 450,
+    "currency": "USD",
+    "colors": [
+      { "name": "Stone", "hex": "#C9BFAF" },
+      { "name": "Ink", "hex": "#181614" }
+    ],
+    "sizes": ["One Size"],
+    "outOfStockSizes": [],
+    "description": "A compact bag designed with clean geometric edges, an adjustable cross-body strap, and secure magnetic flap closure. Fully suede-lined.",
+    "fabric": "100% Smooth Calfskin Leather, Lining: 100% Suede.",
+    "images": [
+      "https://images.unsplash.com/photo-1559563458-527698bf5295?q=80&w=1200",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=1200"
+    ],
+    "isNew": false,
+    "isSale": false
+  },
+  {
+    "id": "p021",
+    "slug": "classic-leather-belt",
+    "name": "Classic Leather Belt",
+    "collection": "accessories",
+    "price": 140,
+    "currency": "USD",
+    "colors": [
+      { "name": "Ink", "hex": "#181614" },
+      { "name": "Cognac", "hex": "#784A31" }
+    ],
+    "sizes": ["75", "80", "85", "90"],
+    "outOfStockSizes": [],
+    "description": "A refined belt in smooth saddle leather, finished with a sleek custom solid-brass buckle. Perfect for cinching coats and trousers alike.",
+    "fabric": "100% Vegetable-Tanned Leather.",
+    "images": [
+      "https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?q=80&w=1200",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=1200"
+    ],
+    "isNew": false,
+    "isSale": false
+  },
+  {
+    "id": "p022",
+    "slug": "sculptural-silver-earrings",
+    "name": "Sculptural Silver Earrings",
+    "collection": "accessories",
+    "price": 190,
+    "currency": "USD",
+    "colors": [
+      { "name": "Silver", "hex": "#E0E0E0" }
+    ],
+    "sizes": ["One Size"],
+    "outOfStockSizes": [],
+    "description": "Minimalist statement earrings featuring fluid organic curves. Handcrafted from recycled sterling silver with a mirror polish finish.",
+    "fabric": "100% Recycled 925 Sterling Silver.",
+    "images": [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=1200",
+      "https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?q=80&w=1200"
+    ],
+    "isNew": true,
+    "isSale": false
+  },
+  {
+    "id": "p023",
+    "slug": "limited-atelier-silk-dress",
+    "name": "Limited Atelier Silk Dress",
+    "collection": "atelier-edit",
+    "price": 950,
+    "currency": "USD",
+    "colors": [
+      { "name": "Eggshell", "hex": "#F0EDE6" }
+    ],
+    "sizes": ["XS", "S", "M", "L"],
+    "outOfStockSizes": ["XS"],
+    "description": "An exquisite bias-cut gown crafted from double-faced silk satin. Flowing asymmetrical drape with hand-rolled hems, part of our limited atelier release.",
+    "fabric": "100% Silk Satin. Made in Paris.",
+    "images": [
+      "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=1600",
+      "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?q=80&w=1600"
+    ],
+    "isNew": true,
+    "isSale": false
+  },
+  {
+    "id": "p024",
+    "slug": "wool-cashmere-atelier-cape",
+    "name": "Wool Cashmere Atelier Cape",
+    "collection": "atelier-edit",
+    "price": 1200,
+    "currency": "USD",
+    "colors": [
+      { "name": "Stone", "hex": "#C9BFAF" }
+    ],
+    "sizes": ["One Size"],
+    "outOfStockSizes": [],
+    "description": "A magnificent oversized cape tailored in double-woven cashmere wool. Features a sculptural stand collar and armhole openings, capturing the essence of couture style.",
+    "fabric": "70% Virgin Wool, 30% Cashmere.",
+    "images": [
+      "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?q=80&w=1600",
+      "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?q=80&w=1600"
+    ],
+    "isNew": true,
+    "isSale": false
+  }
+]
